@@ -1,0 +1,289 @@
+<!-- <!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>IOT Health Dashboard</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 12px; background:#f7f8fb; }
+    header { display:flex; align-items:center; gap:12px; }
+    h1 { margin: 0; font-size:20px; }
+    .grid { display:grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 12px; }
+    .card { background: white; border-radius:8px; padding:12px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+    .small { font-size:13px; color:#666; }
+    #status { margin-left: auto; font-weight:600; color:#2d9cdb; }
+    canvas { width:100% !important; height:240px !important; }
+    .patient-list { display:flex; gap:8px; flex-wrap:wrap; margin-top:8px; }
+    .chip { padding:6px 10px; border-radius:16px; background:#eef6ff; cursor:pointer; }
+    .chip.active { background:#2d9cdb; color:white; }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Smart Health Dashboard</h1>
+    <div id="status">Connecting…</div>
+  </header>
+
+  <div class="small">Live vitals (polled every 5s). Blue = heart rate, green = SpO₂, orange = temp (°C).</div>
+
+  <div style="margin-top:12px">
+    <div class="patient-list" id="patientList"></div>
+  </div>
+
+  <div class="grid" style="margin-top:12px">
+    <div class="card">
+      <h3>Heart Rate (bpm)</h3>
+      <canvas id="hrChart"></canvas>
+    </div>
+    <div class="card">
+      <h3>SpO₂ (%)</h3>
+      <canvas id="spo2Chart"></canvas>
+    </div>
+    <div class="card" style="grid-column: 1 / -1;">
+      <h3>Temperature (°C)</h3>
+      <canvas id="tempChart"></canvas>
+    </div>
+  </div>
+
+<script>
+(() => {
+  const POLL_MS = 2000;
+  const API = '/api/logs';
+  let logs = [];
+  const patients = new Set();
+
+  // charts
+  const hrCtx = document.getElementById('hrChart').getContext('2d');
+  const spo2Ctx = document.getElementById('spo2Chart').getContext('2d');
+  const tempCtx = document.getElementById('tempChart').getContext('2d');
+
+  const hrChart = new Chart(hrCtx, {
+    type: 'line',
+    data: { datasets: [{ label: 'Heart Rate', data: [], borderColor:'#2d9cdb', fill:false, tension:0.2 }] },
+    options: { parsing: { xAxisKey: 't', yAxisKey: 'v' }, scales:{ x:{ type:'time', time:{ unit:'second' } } } }
+  });
+  const spo2Chart = new Chart(spo2Ctx, {
+    type: 'line',
+    data: { datasets: [{ label:'SpO₂', data: [], borderColor:'#2ecc71', fill:false, tension:0.2 }] },
+    options: { parsing: { xAxisKey:'t', yAxisKey:'v' }, scales:{ x:{ type:'time', time:{ unit:'second' } } } }
+  });
+  const tempChart = new Chart(tempCtx, {
+    type: 'line',
+    data: { datasets: [{ label:'Temp (°C)', data: [], borderColor:'#f39c12', fill:false, tension:0.2 }] },
+    options: { parsing: { xAxisKey:'t', yAxisKey:'v' }, scales:{ x:{ type:'time', time:{ unit:'second' } } } }
+  });
+
+  let selectedPatient = null;
+
+  function renderPatientChips() {
+    const box = document.getElementById('patientList');
+    box.innerHTML = '';
+    [...patients].sort().forEach(pid => {
+      const c = document.createElement('div');
+      c.className = 'chip' + (pid===selectedPatient ? ' active' : '');
+      c.textContent = pid;
+      c.onclick = () => { selectedPatient = pid; updateCharts(); renderPatientChips(); };
+      box.appendChild(c);
+    });
+    if (!selectedPatient && patients.size) selectedPatient = [...patients][0];
+  }
+
+  function updateCharts() {
+    const filtered = logs.filter(l => (selectedPatient ? l.patientId === selectedPatient : true)).slice(-100);
+    // transform
+    const hrData = filtered.map(x => ({t: new Date(x.timestamp), v: x.heartRate}));
+    const spo2Data = filtered.map(x => ({t: new Date(x.timestamp), v: x.spo2}));
+    const tempData = filtered.map(x => ({t: new Date(x.timestamp), v: x.temperature}));
+
+    hrChart.data.datasets[0].data = hrData;
+    spo2Chart.data.datasets[0].data = spo2Data;
+    tempChart.data.datasets[0].data = tempData;
+
+    hrChart.update();
+    spo2Chart.update();
+    tempChart.update();
+
+    // status
+    const status = document.getElementById('status');
+    status.textContent = `Last update: ${filtered.length? new Date(filtered[filtered.length-1].timestamp).toLocaleTimeString() : 'no data'}`;
+  }
+
+  async function poll() {
+    try {
+      const res = await fetch(API);
+      const data = await res.json();
+      // normalize: temperature might be stored as integer scaled (like *10), handle both
+      logs = data.map(r => ({
+        patientId: r.patientId,
+        heartRate: Number(r.heartRate),
+        spo2: Number(r.spo2),
+        temperature: (typeof r.temperature === 'number' && r.temperature>100) ? (r.temperature/10) : Number(r.temperature),
+        timestamp: r.timestamp || (r.ts ? new Date(r.ts*1000).toISOString() : new Date().toISOString()),
+        txHash: r.txHash || r.txHash
+      })).sort((a,b)=> new Date(a.timestamp) - new Date(b.timestamp));
+
+      logs.forEach(l => patients.add(l.patientId));
+      renderPatientChips();
+      updateCharts();
+      document.getElementById('status').style.color = '#2d9cdb';
+    } catch (e) {
+      document.getElementById('status').textContent = 'Error';
+      document.getElementById('status').style.color = 'red';
+      console.error('Poll error', e);
+    } finally {
+      setTimeout(poll, POLL_MS);
+    }
+  }
+
+  poll();
+})();
+</script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Health Dashboard</title>
+
+  <!-- ✅ Chart.js + Date Adapter -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns@3"></script>
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f5f7fb;
+      padding: 20px;
+    }
+    h1 {
+      color: #111;
+    }
+    .charts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+      gap: 20px;
+    }
+    .chart-card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+    canvas {
+      width: 100% !important;
+      height: 260px !important;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Smart Health Dashboard</h1>
+  <p>📡 Live vitals update every 5s (Blue = Heart Rate, Green = SpO₂, Orange = Temp)</p>
+
+  <div class="charts">
+    <div class="chart-card">
+      <h3>Heart Rate (bpm)</h3>
+      <canvas id="heartRateChart"></canvas>
+    </div>
+    <div class="chart-card">
+      <h3>SpO₂ (%)</h3>
+      <canvas id="spo2Chart"></canvas>
+    </div>
+    <div class="chart-card" style="grid-column: 1 / -1;">
+      <h3>Temperature (°C)</h3>
+      <canvas id="tempChart"></canvas>
+    </div>
+  </div>
+
+<script>
+  const POLL_MS = 5000; // 5 seconds
+  const API_URL = '/api/logs';
+
+  const ctxHR = document.getElementById('heartRateChart').getContext('2d');
+  const ctxSpO2 = document.getElementById('spo2Chart').getContext('2d');
+  const ctxTemp = document.getElementById('tempChart').getContext('2d');
+
+  // helper to format ms -> HH:MM:SS
+  function fmtTime(ms) {
+    const d = new Date(ms);
+    return d.toLocaleTimeString();
+  }
+
+  function makeLinearTimeChart(ctx, label, color, yBeginAtZero = true) {
+    return new Chart(ctx, {
+      type: 'line',
+      data: { datasets: [{ label, data: [], borderColor: color, fill: false, tension: 0.25 }] },
+      options: {
+        parsing: false, // we're passing {x:ms, y:value}
+        plugins: {
+          tooltip: {
+            callbacks: {
+              title: (items) => items.length ? fmtTime(items[0].parsed.x) : ''
+            }
+          }
+        },
+        scales: {
+          x: {
+            type: 'linear',
+            title: { display: true, text: 'Time' },
+            ticks: {
+              callback: v => fmtTime(v)
+            }
+          },
+          y: {
+            beginAtZero: yBeginAtZero
+          }
+        }
+      }
+    });
+  }
+
+  const heartChart = makeLinearTimeChart(ctxHR, 'Heart Rate (bpm)', '#007bff', true);
+  const spo2Chart = makeLinearTimeChart(ctxSpO2, 'SpO₂ (%)', '#28a745', true);
+  const tempChart = makeLinearTimeChart(ctxTemp, 'Temperature (°C)', '#ff7f0e', false);
+
+  async function pollData() {
+    try {
+      const res = await fetch(API_URL);
+      const data = await res.json();
+      if (!Array.isArray(data) || data.length === 0) {
+        console.log('No vitals yet');
+        setTimeout(pollData, POLL_MS);
+        return;
+      }
+
+      // sort by timestamp and convert timestamp -> ms number
+      const sorted = data
+        .map(v => ({
+          ...v,
+          timestampMs: (v.timestamp) ? new Date(v.timestamp).getTime() : Date.now()
+        }))
+        .sort((a,b) => a.timestampMs - b.timestampMs);
+
+      // fill datasets with {x: ms, y: value}
+      heartChart.data.datasets[0].data = sorted.map(v => ({ x: v.timestampMs, y: Number(v.heartRate) }));
+      spo2Chart.data.datasets[0].data  = sorted.map(v => ({ x: v.timestampMs, y: Number(v.spo2) }));
+      tempChart.data.datasets[0].data  = sorted.map(v => ({ x: v.timestampMs, y: Number(v.temperature) }));
+
+      heartChart.update();
+      spo2Chart.update();
+      tempChart.update();
+
+      console.log('Updated', sorted.length, 'records');
+    } catch (err) {
+      console.error('Polling error', err);
+    } finally {
+      setTimeout(pollData, POLL_MS);
+    }
+  }
+
+  pollData();
+</script>
+
+</body>
+</html>
+
