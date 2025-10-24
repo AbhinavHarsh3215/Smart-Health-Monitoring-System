@@ -1,0 +1,12 @@
+{
+  "name": "simulator",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "node-fetch": "^2.7.0",
+    "wait-port": "^0.2.9"
+  },
+  "scripts": {
+    "start": "node simulator.js"
+  }
+}

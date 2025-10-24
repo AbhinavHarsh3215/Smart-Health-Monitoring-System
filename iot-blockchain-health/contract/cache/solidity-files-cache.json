@@ -1,0 +1,40 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "F:\\Programming\\Web Dev\\Projects\\IOT Project\\Smart-Health-Monitoring-System\\iot-blockchain-health\\contract\\contracts\\VitalRecords.sol": {
+      "lastModificationDate": 1761295803472,
+      "contentHash": "5e095a210c950ccbc9486ee245079180",
+      "sourceName": "contracts/VitalRecords.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.19"
+      ],
+      "artifacts": [
+        "VitalRecords"
+      ]
+    }
+  }
+}
