@@ -4,8 +4,8 @@ require('dotenv').config();
 
 const SID = process.env.TWILIO_ACCOUNT_SID;
 const TOKEN = process.env.TWILIO_AUTH_TOKEN;
-const FROM = process.env.TWILIO_FROM; // e.g., 'whatsapp:+14155238886'
-const TO = process.env.ALERT_TO;      // e.g., 'whatsapp:+91XXXXXXXXXX'
+const FROM = process.env.TWILIO_FROM; 
+const TO = process.env.ALERT_TO;      
 
 let client = null;
 if (SID && TOKEN) client = twilio(SID, TOKEN);
