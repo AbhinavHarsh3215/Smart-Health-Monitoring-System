@@ -1,145 +1,4 @@
-<!-- <!doctype html>
-<html>
-<head>
-  <meta charset="utf-8" />
-  <title>IOT Health Dashboard</title>
-  <style>
-    body { font-family: Arial, sans-serif; margin: 12px; background:#f7f8fb; }
-    header { display:flex; align-items:center; gap:12px; }
-    h1 { margin: 0; font-size:20px; }
-    .grid { display:grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 12px; }
-    .card { background: white; border-radius:8px; padding:12px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
-    .small { font-size:13px; color:#666; }
-    #status { margin-left: auto; font-weight:600; color:#2d9cdb; }
-    canvas { width:100% !important; height:240px !important; }
-    .patient-list { display:flex; gap:8px; flex-wrap:wrap; margin-top:8px; }
-    .chip { padding:6px 10px; border-radius:16px; background:#eef6ff; cursor:pointer; }
-    .chip.active { background:#2d9cdb; color:white; }
-  </style>
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-</head>
-<body>
-  <header>
-    <h1>Smart Health Dashboard</h1>
-    <div id="status">Connecting…</div>
-  </header>
 
-  <div class="small">Live vitals (polled every 5s). Blue = heart rate, green = SpO₂, orange = temp (°C).</div>
-
-  <div style="margin-top:12px">
-    <div class="patient-list" id="patientList"></div>
-  </div>
-
-  <div class="grid" style="margin-top:12px">
-    <div class="card">
-      <h3>Heart Rate (bpm)</h3>
-      <canvas id="hrChart"></canvas>
-    </div>
-    <div class="card">
-      <h3>SpO₂ (%)</h3>
-      <canvas id="spo2Chart"></canvas>
-    </div>
-    <div class="card" style="grid-column: 1 / -1;">
-      <h3>Temperature (°C)</h3>
-      <canvas id="tempChart"></canvas>
-    </div>
-  </div>
-
-<script>
-(() => {
-  const POLL_MS = 2000;
-  const API = '/api/logs';
-  let logs = [];
-  const patients = new Set();
-
-  // charts
-  const hrCtx = document.getElementById('hrChart').getContext('2d');
-  const spo2Ctx = document.getElementById('spo2Chart').getContext('2d');
-  const tempCtx = document.getElementById('tempChart').getContext('2d');
-
-  const hrChart = new Chart(hrCtx, {
-    type: 'line',
-    data: { datasets: [{ label: 'Heart Rate', data: [], borderColor:'#2d9cdb', fill:false, tension:0.2 }] },
-    options: { parsing: { xAxisKey: 't', yAxisKey: 'v' }, scales:{ x:{ type:'time', time:{ unit:'second' } } } }
-  });
-  const spo2Chart = new Chart(spo2Ctx, {
-    type: 'line',
-    data: { datasets: [{ label:'SpO₂', data: [], borderColor:'#2ecc71', fill:false, tension:0.2 }] },
-    options: { parsing: { xAxisKey:'t', yAxisKey:'v' }, scales:{ x:{ type:'time', time:{ unit:'second' } } } }
-  });
-  const tempChart = new Chart(tempCtx, {
-    type: 'line',
-    data: { datasets: [{ label:'Temp (°C)', data: [], borderColor:'#f39c12', fill:false, tension:0.2 }] },
-    options: { parsing: { xAxisKey:'t', yAxisKey:'v' }, scales:{ x:{ type:'time', time:{ unit:'second' } } } }
-  });
-
-  let selectedPatient = null;
-
-  function renderPatientChips() {
-    const box = document.getElementById('patientList');
-    box.innerHTML = '';
-    [...patients].sort().forEach(pid => {
-      const c = document.createElement('div');
-      c.className = 'chip' + (pid===selectedPatient ? ' active' : '');
-      c.textContent = pid;
-      c.onclick = () => { selectedPatient = pid; updateCharts(); renderPatientChips(); };
-      box.appendChild(c);
-    });
-    if (!selectedPatient && patients.size) selectedPatient = [...patients][0];
-  }
-
-  function updateCharts() {
-    const filtered = logs.filter(l => (selectedPatient ? l.patientId === selectedPatient : true)).slice(-100);
-    // transform
-    const hrData = filtered.map(x => ({t: new Date(x.timestamp), v: x.heartRate}));
-    const spo2Data = filtered.map(x => ({t: new Date(x.timestamp), v: x.spo2}));
-    const tempData = filtered.map(x => ({t: new Date(x.timestamp), v: x.temperature}));
-
-    hrChart.data.datasets[0].data = hrData;
-    spo2Chart.data.datasets[0].data = spo2Data;
-    tempChart.data.datasets[0].data = tempData;
-
-    hrChart.update();
-    spo2Chart.update();
-    tempChart.update();
-
-    // status
-    const status = document.getElementById('status');
-    status.textContent = `Last update: ${filtered.length? new Date(filtered[filtered.length-1].timestamp).toLocaleTimeString() : 'no data'}`;
-  }
-
-  async function poll() {
-    try {
-      const res = await fetch(API);
-      const data = await res.json();
-      // normalize: temperature might be stored as integer scaled (like *10), handle both
-      logs = data.map(r => ({
-        patientId: r.patientId,
-        heartRate: Number(r.heartRate),
-        spo2: Number(r.spo2),
-        temperature: (typeof r.temperature === 'number' && r.temperature>100) ? (r.temperature/10) : Number(r.temperature),
-        timestamp: r.timestamp || (r.ts ? new Date(r.ts*1000).toISOString() : new Date().toISOString()),
-        txHash: r.txHash || r.txHash
-      })).sort((a,b)=> new Date(a.timestamp) - new Date(b.timestamp));
-
-      logs.forEach(l => patients.add(l.patientId));
-      renderPatientChips();
-      updateCharts();
-      document.getElementById('status').style.color = '#2d9cdb';
-    } catch (e) {
-      document.getElementById('status').textContent = 'Error';
-      document.getElementById('status').style.color = 'red';
-      console.error('Poll error', e);
-    } finally {
-      setTimeout(poll, POLL_MS);
-    }
-  }
-
-  poll();
-})();
-</script>
-</body>
-</html> -->
 
 
 <!DOCTYPE html>
@@ -153,49 +12,229 @@
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns@3"></script>
 
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
+    :root {
+      --primary: #007bff;
+      --success: #28a745;
+      --warning: #ff7f0e;
+      --surface: #ffffff;
+      --background: #f5f7fb;
+      --text: #111827;
+      --text-secondary: #6b7280;
+      --border: #e5e7eb;
+    }
+
     body {
-      font-family: 'Segoe UI', sans-serif;
-      background: #f5f7fb;
-      padding: 20px;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.5;
+      margin: 0;
+      padding: 24px;
+      -webkit-font-smoothing: antialiased;
     }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .header {
+      margin-bottom: 2rem;
+    }
+
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 1rem;
+    }
+
+    .patient-selector {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      background: var(--surface);
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      box-shadow: 0 1px 2px rgb(0 0 0 / 0.05);
+    }
+
+    .patient-selector label {
+      color: var(--text-secondary);
+      font-size: 0.875rem;
+      font-weight: 500;
+    }
+
+    .patient-selector select {
+      padding: 0.375rem 2rem 0.375rem 0.75rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background-color: var(--surface);
+      color: var(--text);
+      font-size: 0.875rem;
+      font-weight: 500;
+      cursor: pointer;
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236B7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+      background-position: right 0.5rem center;
+      background-repeat: no-repeat;
+      background-size: 1.5em 1.5em;
+    }
+
+    .patient-selector select:focus {
+      outline: 2px solid var(--primary);
+      outline-offset: 2px;
+    }
+
     h1 {
-      color: #111;
+      font-size: 1.875rem;
+      font-weight: 700;
+      margin: 0;
+      background: linear-gradient(135deg, var(--primary), #0056b3);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
     }
+
+    .subtitle {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      margin: 0;
+    }
+
     .charts {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-      gap: 20px;
+      gap: 24px;
+      margin-top: 24px;
     }
+
     .chart-card {
-      background: #fff;
-      padding: 20px;
-      border-radius: 12px;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      background: var(--surface);
+      padding: 1.5rem;
+      border-radius: 16px;
+      box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
+
+    .chart-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.08);
+    }
+
+    .chart-header {
+      display: flex;
+      align-items: center;
+      margin-bottom: 1rem;
+    }
+
+    .chart-icon {
+      width: 2.5rem;
+      height: 2.5rem;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 1rem;
+    }
+
+    .chart-title {
+      flex: 1;
+    }
+
+    .chart-title h3 {
+      margin: 0 0 0.25rem 0;
+      font-size: 1.125rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .chart-subtitle {
+      color: var(--text-secondary);
+      font-size: 0.875rem;
+    }
+
     canvas {
       width: 100% !important;
-      height: 260px !important;
+      height: 280px !important;
+      margin-top: 0.5rem;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 16px;
+      }
+      .charts {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      canvas {
+        height: 240px !important;
+      }
     }
   </style>
 </head>
 
 <body>
-  <h1>Smart Health Dashboard</h1>
-  <p>📡 Live vitals update every 5s (Blue = Heart Rate, Green = SpO₂, Orange = Temp)</p>
+  <div class="container">
+    <div class="header">
+      <h1>Smart Health Dashboard</h1>
+      <div class="header-content">
+        <p class="subtitle">📡 Live vitals update every 5s (Blue = Heart Rate, Green = SpO₂, Orange = Temp)</p>
+        <div class="patient-selector">
+          <label for="patientSelect">Select Patient:</label>
+          <select id="patientSelect"></select>
+        </div>
+      </div>
+    </div>
 
-  <div class="charts">
-    <div class="chart-card">
-      <h3>Heart Rate (bpm)</h3>
-      <canvas id="heartRateChart"></canvas>
-    </div>
-    <div class="chart-card">
-      <h3>SpO₂ (%)</h3>
-      <canvas id="spo2Chart"></canvas>
-    </div>
-    <div class="chart-card" style="grid-column: 1 / -1;">
-      <h3>Temperature (°C)</h3>
-      <canvas id="tempChart"></canvas>
+    <div class="charts">
+      <div class="chart-card">
+        <div class="chart-header">
+          <div class="chart-icon" style="background: #e6f3ff;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2">
+              <path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+            </svg>
+          </div>
+          <div class="chart-title">
+            <h3>Heart Rate</h3>
+            <div class="chart-subtitle">Beats per minute (BPM)</div>
+          </div>
+        </div>
+        <canvas id="heartRateChart"></canvas>
+      </div>
+
+      <div class="chart-card">
+        <div class="chart-header">
+          <div class="chart-icon" style="background: #e6ffe9;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2">
+              <path d="M7 16V4m0 0L3 8m4-4l4 4m6 0v12m0 0l4-4m-4 4l-4-4" />
+            </svg>
+          </div>
+          <div class="chart-title">
+            <h3>SpO₂</h3>
+            <div class="chart-subtitle">Blood Oxygen Saturation (%)</div>
+          </div>
+        </div>
+        <canvas id="spo2Chart"></canvas>
+      </div>
+
+      <div class="chart-card" style="grid-column: 1 / -1;">
+        <div class="chart-header">
+          <div class="chart-icon" style="background: #fff5e6;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--warning)" stroke-width="2">
+              <path d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <div class="chart-title">
+            <h3>Temperature</h3>
+            <div class="chart-subtitle">Body Temperature (°C)</div>
+          </div>
+        </div>
+        <canvas id="tempChart"></canvas>
+      </div>
     </div>
   </div>
 
@@ -246,6 +285,50 @@
   const spo2Chart = makeLinearTimeChart(ctxSpO2, 'SpO₂ (%)', '#28a745', true);
   const tempChart = makeLinearTimeChart(ctxTemp, 'Temperature (°C)', '#ff7f0e', false);
 
+  const patientSelect = document.getElementById('patientSelect');
+  let patientData = {};
+  let currentPatient = null;
+
+  function updatePatientSelector(data) {
+    const patients = [...new Set(data.map(v => v.patientId))].sort();
+    
+    // Only update if we have new patients
+    const currentOptions = [...patientSelect.options].map(opt => opt.value);
+    const hasChanges = patients.length !== currentOptions.length || 
+                      patients.some(p => !currentOptions.includes(p));
+    
+    if (hasChanges) {
+      // Save current selection
+      const currentSelection = patientSelect.value;
+      
+      // Update options
+      patientSelect.innerHTML = '';
+      patients.forEach(patientId => {
+        const option = document.createElement('option');
+        option.value = patientId;
+        option.textContent = `Patient ${patientId}`;
+        patientSelect.appendChild(option);
+      });
+
+      // Restore selection or select first patient
+      patientSelect.value = currentSelection || patients[0];
+      currentPatient = patientSelect.value;
+    }
+  }
+
+  function updateCharts(patientId) {
+    const data = patientData[patientId] || [];
+    
+    // fill datasets with {x: ms, y: value}
+    heartChart.data.datasets[0].data = data.map(v => ({ x: v.timestampMs, y: Number(v.heartRate) }));
+    spo2Chart.data.datasets[0].data  = data.map(v => ({ x: v.timestampMs, y: Number(v.spo2) }));
+    tempChart.data.datasets[0].data  = data.map(v => ({ x: v.timestampMs, y: Number(v.temperature) }));
+
+    heartChart.update();
+    spo2Chart.update();
+    tempChart.update();
+  }
+
   async function pollData() {
     try {
       const res = await fetch(API_URL);
@@ -256,24 +339,28 @@
         return;
       }
 
-      // sort by timestamp and convert timestamp -> ms number
-      const sorted = data
-        .map(v => ({
-          ...v,
-          timestampMs: (v.timestamp) ? new Date(v.timestamp).getTime() : Date.now()
-        }))
-        .sort((a,b) => a.timestampMs - b.timestampMs);
+      // Process and group data by patient
+      const processed = data.map(v => ({
+        ...v,
+        patientId: v.patientId || '1', // Default to '1' if patientId is not present
+        timestampMs: (v.timestamp) ? new Date(v.timestamp).getTime() : Date.now()
+      }));
 
-      // fill datasets with {x: ms, y: value}
-      heartChart.data.datasets[0].data = sorted.map(v => ({ x: v.timestampMs, y: Number(v.heartRate) }));
-      spo2Chart.data.datasets[0].data  = sorted.map(v => ({ x: v.timestampMs, y: Number(v.spo2) }));
-      tempChart.data.datasets[0].data  = sorted.map(v => ({ x: v.timestampMs, y: Number(v.temperature) }));
+      // Group by patient and sort each patient's data by timestamp
+      patientData = processed.reduce((acc, v) => {
+        if (!acc[v.patientId]) acc[v.patientId] = [];
+        acc[v.patientId].push(v);
+        acc[v.patientId].sort((a, b) => a.timestampMs - b.timestampMs);
+        return acc;
+      }, {});
 
-      heartChart.update();
-      spo2Chart.update();
-      tempChart.update();
+      // Update patient selector if needed
+      updatePatientSelector(processed);
+      
+      // Update charts for current patient
+      updateCharts(currentPatient);
 
-      console.log('Updated', sorted.length, 'records');
+      console.log('Updated', processed.length, 'records');
     } catch (err) {
       console.error('Polling error', err);
     } finally {
@@ -281,9 +368,18 @@
     }
   }
 
+  // Handle patient selection change
+  patientSelect.addEventListener('change', (e) => {
+    currentPatient = e.target.value;
+    updateCharts(currentPatient);
+  });
+
   pollData();
 </script>
 
 </body>
 </html>
+
+
+
 

@@ -1,1731 +1,352 @@
 [
   {
-    "patientId": "PAT_A",
-    "heartRate": 84,
-    "spo2": 95,
-    "temperature": 36,
-    "timestamp": "2025-10-24T10:00:27.958Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 80,
-    "spo2": 90,
-    "temperature": 38.9,
-    "timestamp": "2025-10-24T10:15:59.525Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 76,
-    "spo2": 90,
-    "temperature": 37.8,
-    "timestamp": "2025-10-24T10:16:04.528Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 89,
-    "spo2": 98,
-    "temperature": 37.9,
-    "timestamp": "2025-10-24T10:16:14.547Z"
-  },
-  {
     "patientId": "PAT_C",
-    "heartRate": 72,
-    "spo2": 94,
-    "temperature": 36.3,
-    "timestamp": "2025-10-24T10:16:24.068Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 60,
-    "spo2": 94,
-    "temperature": 37.7,
-    "timestamp": "2025-10-24T10:16:29.088Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 105,
-    "spo2": 92,
-    "temperature": 37.9,
-    "timestamp": "2025-10-24T10:16:39.104Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 67,
-    "spo2": 95,
-    "temperature": 38.3,
-    "timestamp": "2025-10-24T10:16:44.111Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 115,
-    "spo2": 90,
-    "temperature": 37.6,
-    "timestamp": "2025-10-24T10:16:49.116Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 79,
-    "spo2": 92,
-    "temperature": 37.6,
-    "timestamp": "2025-10-24T10:16:54.130Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 61,
-    "spo2": 99,
-    "temperature": 37.1,
-    "timestamp": "2025-10-24T10:17:04.149Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 77,
-    "spo2": 94,
-    "temperature": 38,
-    "timestamp": "2025-10-24T10:17:14.156Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 70,
-    "spo2": 92,
-    "temperature": 37.2,
-    "timestamp": "2025-10-24T10:17:19.160Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 81,
-    "spo2": 95,
-    "temperature": 38,
-    "timestamp": "2025-10-24T10:17:24.161Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 89,
-    "spo2": 92,
-    "temperature": 37.8,
-    "timestamp": "2025-10-24T10:25:34.367Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 113,
-    "spo2": 92,
-    "temperature": 36.1,
-    "timestamp": "2025-10-24T10:25:39.388Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 99,
-    "spo2": 97,
-    "temperature": 37.3,
-    "timestamp": "2025-10-24T10:29:31.567Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 96,
-    "spo2": 99,
-    "temperature": 38.4,
-    "timestamp": "2025-10-24T10:29:36.591Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 65,
-    "spo2": 96,
-    "temperature": 38.2,
-    "timestamp": "2025-10-24T10:29:41.605Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 69,
-    "spo2": 98,
-    "temperature": 37.2,
-    "timestamp": "2025-10-24T10:29:46.611Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 100,
-    "spo2": 90,
-    "temperature": 38,
-    "timestamp": "2025-10-24T10:29:56.626Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 65,
-    "spo2": 99,
-    "temperature": 36.3,
-    "timestamp": "2025-10-24T10:30:01.631Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 66,
-    "spo2": 97,
-    "temperature": 37.1,
-    "timestamp": "2025-10-24T10:30:11.644Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 69,
-    "spo2": 96,
-    "temperature": 38.9,
-    "timestamp": "2025-10-24T10:30:21.662Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 67,
-    "spo2": 92,
-    "temperature": 36.5,
-    "timestamp": "2025-10-24T10:30:26.675Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 106,
-    "spo2": 95,
-    "temperature": 37.5,
-    "timestamp": "2025-10-24T10:30:31.677Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 112,
-    "spo2": 91,
-    "temperature": 37.1,
-    "timestamp": "2025-10-24T10:30:36.687Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 68,
-    "spo2": 95,
-    "temperature": 38.1,
-    "timestamp": "2025-10-24T10:30:41.698Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 68,
-    "spo2": 93,
-    "temperature": 38.8,
-    "timestamp": "2025-10-24T10:30:46.701Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 88,
-    "spo2": 91,
-    "temperature": 38.3,
-    "timestamp": "2025-10-24T10:30:51.704Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 66,
-    "spo2": 96,
-    "temperature": 38.1,
-    "timestamp": "2025-10-24T10:32:21.861Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 66,
-    "spo2": 93,
-    "temperature": 36.1,
-    "timestamp": "2025-10-24T10:32:33.193Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 77,
-    "spo2": 98,
-    "temperature": 37.9,
-    "timestamp": "2025-10-24T10:32:38.211Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 91,
-    "spo2": 90,
-    "temperature": 37.9,
-    "timestamp": "2025-10-24T10:32:48.231Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 106,
-    "spo2": 94,
-    "temperature": 38.5,
-    "timestamp": "2025-10-24T10:32:53.235Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 102,
-    "spo2": 98,
-    "temperature": 37,
-    "timestamp": "2025-10-24T10:32:58.240Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 61,
-    "spo2": 98,
-    "temperature": 36.4,
-    "timestamp": "2025-10-24T10:33:03.253Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 104,
-    "spo2": 99,
-    "temperature": 39,
-    "timestamp": "2025-10-24T10:33:13.267Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 102,
-    "spo2": 97,
-    "temperature": 38.1,
-    "timestamp": "2025-10-24T10:33:18.269Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 70,
-    "spo2": 97,
-    "temperature": 38,
-    "timestamp": "2025-10-24T10:33:23.281Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 72,
-    "spo2": 92,
-    "temperature": 36.9,
-    "timestamp": "2025-10-24T10:33:28.290Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 75,
-    "spo2": 96,
-    "temperature": 36.8,
-    "timestamp": "2025-10-24T10:41:28.789Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 92,
-    "spo2": 97,
-    "temperature": 37.8,
-    "timestamp": "2025-10-24T10:41:33.818Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 88,
-    "spo2": 94,
-    "temperature": 37.2,
-    "timestamp": "2025-10-24T10:41:43.838Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 60,
-    "spo2": 91,
-    "temperature": 38,
-    "timestamp": "2025-10-24T10:41:53.851Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 93,
-    "spo2": 93,
-    "temperature": 38.8,
-    "timestamp": "2025-10-24T10:41:58.864Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 64,
-    "spo2": 96,
-    "temperature": 36.2,
-    "timestamp": "2025-10-24T10:42:03.879Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 117,
-    "spo2": 94,
-    "temperature": 36.1,
-    "timestamp": "2025-10-24T10:42:13.916Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 106,
-    "spo2": 90,
-    "temperature": 36.9,
-    "timestamp": "2025-10-24T10:46:09.459Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 77,
-    "spo2": 90,
-    "temperature": 38.9,
-    "timestamp": "2025-10-24T10:46:14.470Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 60,
-    "spo2": 91,
-    "temperature": 39,
-    "timestamp": "2025-10-24T10:46:19.475Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 101,
-    "spo2": 97,
-    "temperature": 36.6,
-    "timestamp": "2025-10-24T10:46:24.478Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 68,
-    "spo2": 98,
-    "temperature": 37.9,
-    "timestamp": "2025-10-24T10:46:29.483Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 102,
-    "spo2": 94,
-    "temperature": 37.2,
-    "timestamp": "2025-10-24T10:46:39.506Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 62,
-    "spo2": 90,
-    "temperature": 38.5,
-    "timestamp": "2025-10-24T10:46:44.519Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 60,
-    "spo2": 93,
-    "temperature": 38.2,
-    "timestamp": "2025-10-24T10:46:49.532Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 100,
-    "spo2": 94,
-    "temperature": 37.9,
-    "timestamp": "2025-10-24T10:46:54.536Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 113,
-    "spo2": 95,
-    "temperature": 38.5,
-    "timestamp": "2025-10-24T10:47:04.558Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 107,
-    "spo2": 93,
-    "temperature": 37.1,
-    "timestamp": "2025-10-24T10:47:09.572Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 100,
-    "spo2": 92,
-    "temperature": 37,
-    "timestamp": "2025-10-24T10:47:14.571Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 64,
-    "spo2": 92,
-    "temperature": 37.8,
-    "timestamp": "2025-10-24T10:47:24.591Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 90,
-    "spo2": 95,
-    "temperature": 38.9,
-    "timestamp": "2025-10-24T10:47:34.611Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 64,
-    "spo2": 92,
-    "temperature": 37,
-    "timestamp": "2025-10-24T10:47:39.625Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 62,
-    "spo2": 96,
-    "temperature": 38.4,
-    "timestamp": "2025-10-24T10:47:44.626Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 82,
-    "spo2": 97,
-    "temperature": 37.6,
-    "timestamp": "2025-10-24T10:47:49.642Z"
-  },
-  {
-    "patientId": "PAT_B",
     "heartRate": 116,
-    "spo2": 92,
-    "temperature": 36.7,
-    "timestamp": "2025-10-24T10:47:59.664Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 110,
-    "spo2": 98,
-    "temperature": 37.6,
-    "timestamp": "2025-10-24T10:48:04.678Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 117,
-    "spo2": 95,
-    "temperature": 37.1,
-    "timestamp": "2025-10-24T10:48:09.682Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 64,
-    "spo2": 98,
-    "temperature": 36.9,
-    "timestamp": "2025-10-24T10:48:14.685Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 82,
-    "spo2": 94,
-    "temperature": 38.5,
-    "timestamp": "2025-10-30T06:51:31.429Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 67,
     "spo2": 99,
-    "temperature": 36.6,
-    "timestamp": "2025-10-30T06:51:36.456Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 111,
-    "spo2": 93,
-    "temperature": 36.9,
-    "timestamp": "2025-10-30T06:52:21.547Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 80,
-    "spo2": 92,
-    "temperature": 38.6,
-    "timestamp": "2025-10-30T06:52:26.562Z"
+    "temperature": 36.4,
+    "timestamp": "2025-11-07T15:57:16.847Z"
   },
   {
     "patientId": "PAT_C",
-    "heartRate": 117,
-    "spo2": 92,
-    "temperature": 36.9,
-    "timestamp": "2025-10-30T06:52:31.564Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 72,
-    "spo2": 98,
-    "temperature": 36.8,
-    "timestamp": "2025-10-30T06:52:36.579Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 108,
-    "spo2": 96,
-    "temperature": 38.7,
-    "timestamp": "2025-10-30T06:52:46.589Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 74,
-    "spo2": 99,
-    "temperature": 38.4,
-    "timestamp": "2025-10-30T06:53:04.702Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 111,
-    "spo2": 99,
-    "temperature": 36.8,
-    "timestamp": "2025-10-30T06:53:09.723Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 92,
-    "spo2": 93,
-    "temperature": 39,
-    "timestamp": "2025-10-30T06:53:14.734Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 88,
-    "spo2": 98,
-    "temperature": 36.9,
-    "timestamp": "2025-10-30T06:53:19.745Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 75,
-    "spo2": 93,
-    "temperature": 38.4,
-    "timestamp": "2025-10-30T06:53:29.757Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 114,
-    "spo2": 99,
-    "temperature": 38.8,
-    "timestamp": "2025-10-30T06:53:34.769Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 114,
-    "spo2": 96,
-    "temperature": 37,
-    "timestamp": "2025-10-30T06:53:39.783Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 79,
-    "spo2": 97,
-    "temperature": 38.9,
-    "timestamp": "2025-10-30T06:53:44.791Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 70,
-    "spo2": 96,
-    "temperature": 36,
-    "timestamp": "2025-10-30T06:53:49.798Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 99,
-    "spo2": 93,
-    "temperature": 38.9,
-    "timestamp": "2025-10-30T06:53:59.813Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 83,
-    "spo2": 97,
-    "temperature": 37.8,
-    "timestamp": "2025-10-30T06:54:04.816Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 85,
-    "spo2": 91,
-    "temperature": 38.1,
-    "timestamp": "2025-10-30T06:55:02.481Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 79,
-    "spo2": 97,
-    "temperature": 37.8,
-    "timestamp": "2025-10-30T06:55:07.500Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 64,
-    "spo2": 96,
-    "temperature": 37.1,
-    "timestamp": "2025-10-30T06:55:17.519Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 65,
-    "spo2": 92,
-    "temperature": 38.8,
-    "timestamp": "2025-10-30T06:55:27.540Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 81,
-    "spo2": 95,
-    "temperature": 37.3,
-    "timestamp": "2025-10-30T06:55:32.542Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 101,
-    "spo2": 94,
-    "temperature": 37.9,
-    "timestamp": "2025-10-30T06:55:42.555Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 66,
-    "spo2": 97,
-    "temperature": 36.6,
-    "timestamp": "2025-10-30T06:55:47.558Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 62,
-    "spo2": 99,
-    "temperature": 38.6,
-    "timestamp": "2025-10-30T06:55:57.567Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 79,
-    "spo2": 94,
-    "temperature": 37.6,
-    "timestamp": "2025-10-30T06:56:02.568Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 78,
-    "spo2": 99,
-    "temperature": 37.3,
-    "timestamp": "2025-10-30T06:56:12.582Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 107,
-    "spo2": 90,
-    "temperature": 36.8,
-    "timestamp": "2025-10-30T06:56:22.603Z"
-  },
-  {
-    "patientId": "PAT_A",
     "heartRate": 100,
     "spo2": 99,
-    "temperature": 37.7,
-    "timestamp": "2025-10-30T06:56:27.612Z"
+    "temperature": 38.4,
+    "timestamp": "2025-11-07T15:57:21.893Z"
   },
   {
     "patientId": "PAT_A",
-    "heartRate": 62,
-    "spo2": 93,
-    "temperature": 38.9,
-    "timestamp": "2025-10-30T06:56:37.624Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 66,
+    "heartRate": 114,
     "spo2": 99,
-    "temperature": 38.3,
-    "timestamp": "2025-10-30T06:56:42.637Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 98,
-    "spo2": 93,
-    "temperature": 37.7,
-    "timestamp": "2025-10-30T06:56:47.644Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 96,
-    "spo2": 96,
-    "temperature": 38,
-    "timestamp": "2025-10-30T06:56:57.664Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 64,
-    "spo2": 92,
-    "temperature": 38.7,
-    "timestamp": "2025-10-30T06:57:02.669Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 72,
-    "spo2": 95,
-    "temperature": 38.2,
-    "timestamp": "2025-10-30T06:57:07.676Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 67,
-    "spo2": 91,
-    "temperature": 38.2,
-    "timestamp": "2025-10-30T06:57:12.684Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 93,
-    "spo2": 93,
-    "temperature": 36.4,
-    "timestamp": "2025-10-30T06:58:48.736Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 80,
-    "spo2": 90,
-    "temperature": 37.3,
-    "timestamp": "2025-10-30T06:58:53.751Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 112,
-    "spo2": 92,
-    "temperature": 36.2,
-    "timestamp": "2025-10-30T06:59:03.775Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 86,
-    "spo2": 99,
-    "temperature": 36.7,
-    "timestamp": "2025-10-30T06:59:08.779Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 89,
-    "spo2": 90,
-    "temperature": 37.4,
-    "timestamp": "2025-10-30T06:59:18.792Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 105,
-    "spo2": 98,
-    "temperature": 37,
-    "timestamp": "2025-10-30T06:59:28.803Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 72,
-    "spo2": 93,
-    "temperature": 38.9,
-    "timestamp": "2025-10-30T06:59:33.808Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 102,
-    "spo2": 96,
-    "temperature": 37.3,
-    "timestamp": "2025-10-30T06:59:38.810Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 78,
-    "spo2": 95,
-    "temperature": 37.7,
-    "timestamp": "2025-10-30T06:59:43.824Z"
+    "temperature": 38.1,
+    "timestamp": "2025-11-07T15:57:26.895Z"
   },
   {
     "patientId": "PAT_C",
     "heartRate": 116,
-    "spo2": 96,
-    "temperature": 37.9,
-    "timestamp": "2025-10-30T06:59:48.825Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 60,
-    "spo2": 96,
-    "temperature": 37.8,
-    "timestamp": "2025-10-30T06:59:53.837Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 67,
-    "spo2": 90,
-    "temperature": 36.5,
-    "timestamp": "2025-10-30T07:00:03.855Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 101,
-    "spo2": 95,
-    "temperature": 38.6,
-    "timestamp": "2025-10-30T07:00:13.861Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 89,
-    "spo2": 93,
-    "temperature": 36.5,
-    "timestamp": "2025-10-30T07:00:18.870Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 101,
-    "spo2": 98,
-    "temperature": 38,
-    "timestamp": "2025-10-30T07:00:28.887Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 63,
-    "spo2": 99,
-    "temperature": 37.1,
-    "timestamp": "2025-10-30T07:00:33.896Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 117,
-    "spo2": 99,
-    "temperature": 37.9,
-    "timestamp": "2025-10-30T07:01:03.962Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 62,
-    "spo2": 97,
-    "temperature": 37.3,
-    "timestamp": "2025-10-30T07:01:08.966Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 75,
-    "spo2": 98,
-    "temperature": 38.1,
-    "timestamp": "2025-10-30T07:01:13.969Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 82,
-    "spo2": 94,
-    "temperature": 36,
-    "timestamp": "2025-10-30T07:01:18.979Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 83,
-    "spo2": 90,
-    "temperature": 38.2,
-    "timestamp": "2025-10-30T07:01:28.986Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 100,
-    "spo2": 94,
-    "temperature": 38,
-    "timestamp": "2025-10-30T07:01:33.999Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 63,
-    "spo2": 98,
-    "temperature": 37.6,
-    "timestamp": "2025-10-30T07:01:39.005Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 80,
-    "spo2": 94,
-    "temperature": 36.5,
-    "timestamp": "2025-10-30T07:01:49.032Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 111,
-    "spo2": 99,
-    "temperature": 38,
-    "timestamp": "2025-10-30T07:01:54.032Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 99,
-    "spo2": 95,
-    "temperature": 38.9,
-    "timestamp": "2025-10-30T07:01:59.033Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 97,
-    "spo2": 96,
-    "temperature": 37,
-    "timestamp": "2025-10-30T07:02:04.046Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 100,
-    "spo2": 92,
-    "temperature": 38.1,
-    "timestamp": "2025-10-30T07:02:09.047Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 111,
-    "spo2": 90,
-    "temperature": 36.5,
-    "timestamp": "2025-10-30T07:02:14.047Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 108,
-    "spo2": 97,
-    "temperature": 38,
-    "timestamp": "2025-10-30T07:02:19.047Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 98,
-    "spo2": 96,
-    "temperature": 36.8,
-    "timestamp": "2025-10-30T07:02:24.056Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 93,
-    "spo2": 92,
-    "temperature": 37.9,
-    "timestamp": "2025-10-30T07:02:34.063Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 72,
-    "spo2": 95,
-    "temperature": 36.9,
-    "timestamp": "2025-10-30T07:02:44.082Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 106,
-    "spo2": 99,
-    "temperature": 37.7,
-    "timestamp": "2025-10-30T07:02:54.106Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 90,
-    "spo2": 95,
-    "temperature": 38.9,
-    "timestamp": "2025-10-30T07:02:59.116Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 88,
-    "spo2": 99,
-    "temperature": 37.6,
-    "timestamp": "2025-10-30T07:03:04.118Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 62,
-    "spo2": 97,
-    "temperature": 36.3,
-    "timestamp": "2025-10-30T07:03:09.118Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 93,
-    "spo2": 91,
-    "temperature": 38.8,
-    "timestamp": "2025-10-30T07:03:14.119Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 96,
-    "spo2": 97,
-    "temperature": 36.9,
-    "timestamp": "2025-10-30T07:03:19.133Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 99,
-    "spo2": 94,
-    "temperature": 37.2,
-    "timestamp": "2025-10-30T07:03:24.135Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 70,
-    "spo2": 94,
-    "temperature": 37.3,
-    "timestamp": "2025-10-30T07:03:34.153Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 99,
-    "spo2": 90,
-    "temperature": 36,
-    "timestamp": "2025-10-30T07:03:44.168Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 83,
-    "spo2": 90,
-    "temperature": 36.4,
-    "timestamp": "2025-10-30T07:03:54.175Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 74,
-    "spo2": 95,
-    "temperature": 38.1,
-    "timestamp": "2025-10-30T07:04:04.196Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 97,
-    "spo2": 97,
-    "temperature": 36.1,
-    "timestamp": "2025-10-30T07:04:09.205Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 92,
-    "spo2": 95,
-    "temperature": 37.4,
-    "timestamp": "2025-10-30T07:04:19.223Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 105,
-    "spo2": 97,
-    "temperature": 37.3,
-    "timestamp": "2025-10-30T07:04:29.231Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 81,
-    "spo2": 91,
-    "temperature": 37.7,
-    "timestamp": "2025-10-30T07:04:34.244Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 108,
-    "spo2": 95,
-    "temperature": 37.8,
-    "timestamp": "2025-10-30T07:04:44.260Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 69,
-    "spo2": 90,
-    "temperature": 38.8,
-    "timestamp": "2025-10-30T07:04:49.269Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 104,
-    "spo2": 98,
-    "temperature": 38.3,
-    "timestamp": "2025-10-30T07:04:54.278Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 110,
-    "spo2": 93,
-    "temperature": 37.2,
-    "timestamp": "2025-10-30T07:04:59.292Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 76,
-    "spo2": 97,
-    "temperature": 38.7,
-    "timestamp": "2025-10-30T07:05:04.306Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 119,
-    "spo2": 95,
-    "temperature": 37.4,
-    "timestamp": "2025-10-30T07:05:09.312Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 101,
-    "spo2": 98,
-    "temperature": 36.8,
-    "timestamp": "2025-10-30T07:05:14.316Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 68,
-    "spo2": 92,
-    "temperature": 38.3,
-    "timestamp": "2025-10-30T07:05:19.316Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 67,
-    "spo2": 95,
-    "temperature": 38.1,
-    "timestamp": "2025-10-30T07:05:24.316Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 80,
-    "spo2": 96,
-    "temperature": 36.5,
-    "timestamp": "2025-10-30T07:05:29.321Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 90,
     "spo2": 95,
     "temperature": 37,
-    "timestamp": "2025-10-30T07:05:39.331Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 88,
-    "spo2": 91,
-    "temperature": 38,
-    "timestamp": "2025-10-30T07:05:49.335Z"
+    "timestamp": "2025-11-07T15:57:31.903Z"
   },
   {
     "patientId": "PAT_B",
-    "heartRate": 69,
-    "spo2": 93,
-    "temperature": 36.9,
-    "timestamp": "2025-10-30T07:05:54.351Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 118,
-    "spo2": 98,
-    "temperature": 36.4,
-    "timestamp": "2025-10-30T07:06:04.357Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 117,
-    "spo2": 99,
-    "temperature": 38.8,
-    "timestamp": "2025-10-30T07:06:09.362Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 69,
-    "spo2": 92,
-    "temperature": 37.8,
-    "timestamp": "2025-10-30T07:06:14.376Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 61,
-    "spo2": 95,
-    "temperature": 38.2,
-    "timestamp": "2025-10-30T07:06:24.399Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 100,
-    "spo2": 95,
-    "temperature": 38.7,
-    "timestamp": "2025-10-30T07:06:29.415Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 85,
-    "spo2": 96,
-    "temperature": 37.4,
-    "timestamp": "2025-10-30T07:06:34.422Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 88,
-    "spo2": 91,
-    "temperature": 37,
-    "timestamp": "2025-10-30T07:06:39.424Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 79,
-    "spo2": 91,
-    "temperature": 38.9,
-    "timestamp": "2025-10-30T07:06:49.438Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 101,
-    "spo2": 95,
-    "temperature": 38.4,
-    "timestamp": "2025-10-30T07:06:54.453Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 113,
-    "spo2": 96,
-    "temperature": 37.4,
-    "timestamp": "2025-10-30T07:06:59.458Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 101,
-    "spo2": 99,
-    "temperature": 37.9,
-    "timestamp": "2025-10-30T07:07:04.461Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 103,
-    "spo2": 94,
-    "temperature": 36.6,
-    "timestamp": "2025-10-30T07:07:09.474Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 72,
-    "spo2": 92,
-    "temperature": 37.9,
-    "timestamp": "2025-10-30T07:07:14.477Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 60,
-    "spo2": 90,
-    "temperature": 38.1,
-    "timestamp": "2025-10-30T07:07:19.480Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 77,
-    "spo2": 98,
-    "temperature": 37.6,
-    "timestamp": "2025-10-30T07:07:24.492Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 105,
-    "spo2": 93,
-    "temperature": 37,
-    "timestamp": "2025-10-30T07:07:34.507Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 78,
-    "spo2": 95,
-    "temperature": 38.3,
-    "timestamp": "2025-10-30T07:07:39.509Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 103,
-    "spo2": 92,
-    "temperature": 36.5,
-    "timestamp": "2025-10-30T07:07:44.515Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 74,
-    "spo2": 95,
-    "temperature": 37,
-    "timestamp": "2025-10-30T07:07:49.526Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 61,
-    "spo2": 99,
-    "temperature": 38.6,
-    "timestamp": "2025-10-30T07:07:54.528Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 92,
-    "spo2": 99,
-    "temperature": 37.1,
-    "timestamp": "2025-10-30T07:07:59.536Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 95,
-    "spo2": 99,
-    "temperature": 37.3,
-    "timestamp": "2025-10-30T07:08:09.555Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 82,
-    "spo2": 97,
-    "temperature": 36.6,
-    "timestamp": "2025-10-30T07:08:14.558Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 97,
-    "spo2": 96,
-    "temperature": 37.7,
-    "timestamp": "2025-10-30T07:08:24.570Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 101,
-    "spo2": 97,
-    "temperature": 36.2,
-    "timestamp": "2025-10-30T07:08:34.587Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 110,
-    "spo2": 95,
-    "temperature": 36.9,
-    "timestamp": "2025-10-30T07:08:39.596Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 97,
-    "spo2": 90,
-    "temperature": 38.4,
-    "timestamp": "2025-10-30T07:08:44.610Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 109,
-    "spo2": 91,
-    "temperature": 36.6,
-    "timestamp": "2025-10-30T14:33:47.726Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 73,
-    "spo2": 95,
-    "temperature": 38.4,
-    "timestamp": "2025-10-30T14:33:52.752Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 89,
-    "spo2": 98,
-    "temperature": 36.5,
-    "timestamp": "2025-10-30T14:33:57.773Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 86,
-    "spo2": 91,
-    "temperature": 37.3,
-    "timestamp": "2025-10-30T14:34:02.788Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 96,
-    "spo2": 94,
-    "temperature": 37.1,
-    "timestamp": "2025-10-31T08:01:37.151Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 102,
-    "spo2": 92,
-    "temperature": 38.9,
-    "timestamp": "2025-10-31T08:01:42.175Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 91,
-    "spo2": 98,
-    "temperature": 37,
-    "timestamp": "2025-10-31T08:01:47.183Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 112,
-    "spo2": 93,
-    "temperature": 36.6,
-    "timestamp": "2025-10-31T08:01:57.211Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 115,
-    "spo2": 96,
-    "temperature": 36.8,
-    "timestamp": "2025-10-31T08:02:02.216Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 80,
-    "spo2": 93,
-    "temperature": 36.1,
-    "timestamp": "2025-10-31T08:02:07.217Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 82,
-    "spo2": 96,
-    "temperature": 38.5,
-    "timestamp": "2025-10-31T08:02:17.225Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 96,
-    "spo2": 94,
-    "temperature": 38.7,
-    "timestamp": "2025-10-31T08:02:22.242Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 85,
-    "spo2": 94,
-    "temperature": 38.8,
-    "timestamp": "2025-10-31T08:02:27.255Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 65,
-    "spo2": 98,
-    "temperature": 37.9,
-    "timestamp": "2025-10-31T08:02:32.262Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 106,
-    "spo2": 92,
-    "temperature": 36.1,
-    "timestamp": "2025-10-31T08:02:42.277Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 81,
-    "spo2": 93,
-    "temperature": 37.9,
-    "timestamp": "2025-10-31T08:02:47.280Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 78,
-    "spo2": 90,
-    "temperature": 36.2,
-    "timestamp": "2025-10-31T08:02:52.287Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 89,
-    "spo2": 94,
-    "temperature": 36.9,
-    "timestamp": "2025-10-31T08:03:02.303Z"
-  },
-  {
-    "patientId": "PAT_A",
     "heartRate": 71,
-    "spo2": 98,
-    "temperature": 36.4,
-    "timestamp": "2025-10-31T08:03:07.310Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 82,
-    "spo2": 92,
-    "temperature": 37.9,
-    "timestamp": "2025-10-31T08:03:17.325Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 62,
     "spo2": 93,
     "temperature": 36.1,
-    "timestamp": "2025-10-31T08:03:22.329Z"
+    "timestamp": "2025-11-07T15:57:36.914Z"
   },
   {
-    "patientId": "PAT_A",
-    "heartRate": 88,
-    "spo2": 98,
-    "temperature": 36.3,
-    "timestamp": "2025-10-31T08:03:27.330Z"
+    "patientId": "PAT_B",
+    "heartRate": 103,
+    "spo2": 95,
+    "temperature": 38.6,
+    "timestamp": "2025-11-07T15:57:41.916Z"
   },
   {
     "patientId": "PAT_C",
-    "heartRate": 71,
-    "spo2": 98,
-    "temperature": 37.2,
-    "timestamp": "2025-10-31T08:03:32.335Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 98,
-    "spo2": 90,
-    "temperature": 38.2,
-    "timestamp": "2025-10-31T08:03:42.358Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 88,
-    "spo2": 93,
-    "temperature": 36.7,
-    "timestamp": "2025-10-31T08:03:47.364Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 62,
-    "spo2": 94,
-    "temperature": 36,
-    "timestamp": "2025-10-31T08:03:57.375Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 67,
-    "spo2": 94,
-    "temperature": 38.6,
-    "timestamp": "2025-10-31T08:04:07.386Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 75,
-    "spo2": 98,
-    "temperature": 37.5,
-    "timestamp": "2025-10-31T08:04:12.391Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 61,
-    "spo2": 97,
-    "temperature": 37,
-    "timestamp": "2025-10-31T08:04:22.417Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 109,
-    "spo2": 99,
-    "temperature": 38.6,
-    "timestamp": "2025-10-31T08:04:32.440Z"
-  },
-  {
-    "patientId": "PAT_B",
     "heartRate": 94,
-    "spo2": 97,
-    "temperature": 37.5,
-    "timestamp": "2025-10-31T08:04:37.457Z"
+    "spo2": 95,
+    "temperature": 36.7,
+    "timestamp": "2025-11-07T15:57:46.930Z"
   },
   {
     "patientId": "PAT_B",
-    "heartRate": 67,
-    "spo2": 99,
-    "temperature": 38.5,
-    "timestamp": "2025-10-31T08:04:47.479Z"
+    "heartRate": 105,
+    "spo2": 92,
+    "temperature": 38.4,
+    "timestamp": "2025-11-07T15:57:56.936Z"
   },
   {
     "patientId": "PAT_C",
     "heartRate": 71,
     "spo2": 97,
-    "temperature": 37.4,
-    "timestamp": "2025-10-31T08:04:52.483Z"
+    "temperature": 38,
+    "timestamp": "2025-11-07T15:58:01.938Z"
   },
   {
-    "patientId": "PAT_A",
+    "patientId": "PAT_C",
     "heartRate": 87,
+    "spo2": 96,
+    "temperature": 36.6,
+    "timestamp": "2025-11-07T15:58:06.941Z"
+  },
+  {
+    "patientId": "PAT_C",
+    "heartRate": 65,
+    "spo2": 93,
+    "temperature": 37.4,
+    "timestamp": "2025-11-07T15:58:16.962Z"
+  },
+  {
+    "patientId": "PAT_B",
+    "heartRate": 106,
     "spo2": 99,
+    "temperature": 37.1,
+    "timestamp": "2025-11-07T15:58:21.967Z"
+  },
+  {
+    "patientId": "PAT_B",
+    "heartRate": 73,
+    "spo2": 93,
     "temperature": 37,
-    "timestamp": "2025-10-31T08:05:02.492Z"
+    "timestamp": "2025-11-07T15:58:26.977Z"
+  },
+  {
+    "patientId": "PAT_B",
+    "heartRate": 111,
+    "spo2": 99,
+    "temperature": 38.8,
+    "timestamp": "2025-11-07T15:58:37.006Z"
+  },
+  {
+    "patientId": "PAT_C",
+    "heartRate": 73,
+    "spo2": 99,
+    "temperature": 36.3,
+    "timestamp": "2025-11-07T15:58:42.018Z"
+  },
+  {
+    "patientId": "PAT_C",
+    "heartRate": 103,
+    "spo2": 92,
+    "temperature": 36,
+    "timestamp": "2025-11-07T15:58:52.038Z"
+  },
+  {
+    "patientId": "PAT_C",
+    "heartRate": 97,
+    "spo2": 96,
+    "temperature": 37.6,
+    "timestamp": "2025-11-07T15:58:57.044Z"
+  },
+  {
+    "patientId": "PAT_C",
+    "heartRate": 61,
+    "spo2": 97,
+    "temperature": 37,
+    "timestamp": "2025-11-07T15:59:07.051Z"
+  },
+  {
+    "patientId": "PAT_C",
+    "heartRate": 94,
+    "spo2": 98,
+    "temperature": 37.6,
+    "timestamp": "2025-11-07T15:59:17.068Z"
+  },
+  {
+    "patientId": "PAT_B",
+    "heartRate": 116,
+    "spo2": 95,
+    "temperature": 37,
+    "timestamp": "2025-11-07T15:59:27.093Z"
   },
   {
     "patientId": "PAT_A",
-    "heartRate": 110,
+    "heartRate": 94,
     "spo2": 98,
     "temperature": 37.8,
-    "timestamp": "2025-10-31T08:05:12.502Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 94,
-    "spo2": 91,
-    "temperature": 37.9,
-    "timestamp": "2025-10-31T08:05:17.510Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 116,
-    "spo2": 90,
-    "temperature": 36.4,
-    "timestamp": "2025-10-31T08:05:22.514Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 111,
-    "spo2": 95,
-    "temperature": 36.1,
-    "timestamp": "2025-10-31T08:05:27.518Z"
-  },
-  {
-    "patientId": "PAT_A",
-    "heartRate": 107,
-    "spo2": 96,
-    "temperature": 38.3,
-    "timestamp": "2025-10-31T08:05:32.527Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 66,
-    "spo2": 90,
-    "temperature": 38.8,
-    "timestamp": "2025-10-31T08:05:37.542Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 113,
-    "spo2": 92,
-    "temperature": 38.1,
-    "timestamp": "2025-10-31T08:05:42.550Z"
+    "timestamp": "2025-11-07T15:59:32.108Z"
   },
   {
     "patientId": "PAT_B",
     "heartRate": 91,
-    "spo2": 92,
-    "temperature": 38.4,
-    "timestamp": "2025-10-31T08:05:47.561Z"
+    "spo2": 99,
+    "temperature": 38.6,
+    "timestamp": "2025-11-07T15:59:37.109Z"
   },
   {
-    "patientId": "PAT_C",
-    "heartRate": 74,
-    "spo2": 93,
-    "temperature": 36.2,
-    "timestamp": "2025-10-31T08:05:52.562Z"
+    "patientId": "PAT_A",
+    "heartRate": 66,
+    "spo2": 95,
+    "temperature": 36.3,
+    "timestamp": "2025-11-07T15:59:42.120Z"
   },
   {
-    "patientId": "PAT_C",
-    "heartRate": 62,
-    "spo2": 90,
-    "temperature": 38.7,
-    "timestamp": "2025-10-31T08:06:02.580Z"
+    "patientId": "PAT_B",
+    "heartRate": 85,
+    "spo2": 94,
+    "temperature": 36.3,
+    "timestamp": "2025-11-07T15:59:52.128Z"
   },
   {
     "patientId": "PAT_C",
     "heartRate": 81,
+    "spo2": 92,
+    "temperature": 38,
+    "timestamp": "2025-11-07T16:00:02.140Z"
+  },
+  {
+    "patientId": "PAT_A",
+    "heartRate": 105,
+    "spo2": 95,
+    "temperature": 37.5,
+    "timestamp": "2025-11-07T16:00:07.145Z"
+  },
+  {
+    "patientId": "PAT_A",
+    "heartRate": 82,
+    "spo2": 92,
+    "temperature": 36.3,
+    "timestamp": "2025-11-07T16:00:12.158Z"
+  },
+  {
+    "patientId": "PAT_B",
+    "heartRate": 74,
+    "spo2": 96,
+    "temperature": 36.9,
+    "timestamp": "2025-11-07T16:00:22.173Z"
+  },
+  {
+    "patientId": "PAT_C",
+    "heartRate": 109,
+    "spo2": 95,
+    "temperature": 36.7,
+    "timestamp": "2025-11-07T16:00:32.200Z"
+  },
+  {
+    "patientId": "PAT_A",
+    "heartRate": 74,
+    "spo2": 98,
+    "temperature": 38.6,
+    "timestamp": "2025-11-07T16:00:37.210Z"
+  },
+  {
+    "patientId": "PAT_C",
+    "heartRate": 114,
+    "spo2": 92,
+    "temperature": 37,
+    "timestamp": "2025-11-07T16:00:42.213Z"
+  },
+  {
+    "patientId": "PAT_A",
+    "heartRate": 60,
+    "spo2": 95,
+    "temperature": 37,
+    "timestamp": "2025-11-07T16:00:47.221Z"
+  },
+  {
+    "patientId": "PAT_B",
+    "heartRate": 80,
+    "spo2": 91,
+    "temperature": 37.3,
+    "timestamp": "2025-11-07T16:00:57.243Z"
+  },
+  {
+    "patientId": "PAT_C",
+    "heartRate": 68,
+    "spo2": 91,
+    "temperature": 37.4,
+    "timestamp": "2025-11-07T16:01:07.263Z"
+  },
+  {
+    "patientId": "PAT_A",
+    "heartRate": 90,
+    "spo2": 91,
+    "temperature": 36.5,
+    "timestamp": "2025-11-07T16:01:17.273Z"
+  },
+  {
+    "patientId": "PAT_B",
+    "heartRate": 105,
+    "spo2": 96,
+    "temperature": 38.6,
+    "timestamp": "2025-11-07T16:01:27.286Z"
+  },
+  {
+    "patientId": "PAT_B",
+    "heartRate": 107,
+    "spo2": 90,
+    "temperature": 38.2,
+    "timestamp": "2025-11-07T16:01:32.301Z"
+  },
+  {
+    "patientId": "PAT_C",
+    "heartRate": 69,
+    "spo2": 93,
+    "temperature": 36.9,
+    "timestamp": "2025-11-07T16:01:37.316Z"
+  },
+  {
+    "patientId": "PAT_B",
+    "heartRate": 114,
+    "spo2": 98,
+    "temperature": 37.5,
+    "timestamp": "2025-11-07T16:01:42.317Z"
+  },
+  {
+    "patientId": "PAT_A",
+    "heartRate": 80,
+    "spo2": 97,
+    "temperature": 38.9,
+    "timestamp": "2025-11-07T16:01:47.328Z"
+  },
+  {
+    "patientId": "PAT_C",
+    "heartRate": 73,
     "spo2": 94,
     "temperature": 38,
-    "timestamp": "2025-10-31T08:06:07.581Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 62,
-    "spo2": 92,
-    "temperature": 37.7,
-    "timestamp": "2025-10-31T08:06:12.588Z"
+    "timestamp": "2025-11-07T16:01:52.332Z"
   },
   {
     "patientId": "PAT_A",
-    "heartRate": 104,
-    "spo2": 93,
-    "temperature": 38.7,
-    "timestamp": "2025-10-31T08:06:22.606Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 69,
+    "heartRate": 99,
     "spo2": 99,
-    "temperature": 37.3,
-    "timestamp": "2025-10-31T08:06:27.612Z"
+    "temperature": 38.5,
+    "timestamp": "2025-11-07T16:01:57.342Z"
   },
   {
     "patientId": "PAT_C",
-    "heartRate": 115,
-    "spo2": 97,
-    "temperature": 38.6,
-    "timestamp": "2025-10-31T08:06:37.630Z"
-  },
-  {
-    "patientId": "PAT_C",
-    "heartRate": 95,
+    "heartRate": 104,
     "spo2": 95,
-    "temperature": 36.6,
-    "timestamp": "2025-10-31T08:06:42.635Z"
+    "temperature": 36.8,
+    "timestamp": "2025-11-07T16:02:02.356Z"
+  },
+  {
+    "patientId": "PAT_B",
+    "heartRate": 73,
+    "spo2": 90,
+    "temperature": 37.6,
+    "timestamp": "2025-11-07T16:02:07.372Z"
   },
   {
     "patientId": "PAT_C",
     "heartRate": 62,
-    "spo2": 96,
-    "temperature": 38.3,
-    "timestamp": "2025-10-31T08:06:52.651Z"
-  },
-  {
-    "patientId": "PAT_B",
-    "heartRate": 90,
-    "spo2": 92,
-    "temperature": 37.3,
-    "timestamp": "2025-10-31T08:06:57.657Z"
+    "spo2": 99,
+    "temperature": 38,
+    "timestamp": "2025-11-07T16:02:17.389Z"
   },
   {
     "patientId": "PAT_A",
-    "heartRate": 84,
+    "heartRate": 61,
     "spo2": 92,
+    "temperature": 36.5,
+    "timestamp": "2025-11-07T16:02:22.394Z"
+  },
+  {
+    "patientId": "PAT_C",
+    "heartRate": 88,
+    "spo2": 91,
     "temperature": 36.6,
-    "timestamp": "2025-10-31T08:07:02.661Z"
+    "timestamp": "2025-11-07T16:02:32.404Z"
+  },
+  {
+    "patientId": "PAT_B",
+    "heartRate": 91,
+    "spo2": 97,
+    "temperature": 38.3,
+    "timestamp": "2025-11-07T16:02:42.422Z"
+  },
+  {
+    "patientId": "PAT_B",
+    "heartRate": 70,
+    "spo2": 96,
+    "temperature": 37.6,
+    "timestamp": "2025-11-07T16:02:47.432Z"
+  },
+  {
+    "patientId": "PAT_B",
+    "heartRate": 75,
+    "spo2": 97,
+    "temperature": 36.9,
+    "timestamp": "2025-11-07T16:02:52.433Z"
   }
 ]
